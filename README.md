@@ -19,5 +19,6 @@ replays identically.
 Local validation: perft matches an independent reference implementation
 through depth 6; 19,897 random positions, 0 legal-move mismatches;
 vs the real checkers-lite depth-7 house baseline: W4 D1 L0 in 5 games.
+Practice trial-0 via kit grade-local: Elo 1031 (W4 D12 L8), working.
 
 Built with AI agents for [@giber-way](https://make.fun) on make.fun.
